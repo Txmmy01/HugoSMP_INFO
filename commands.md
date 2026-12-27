@@ -1,75 +1,148 @@
-# Commands
+# Commands – HugoSMP
 
-Commands sind Befehle, die du im Minecraft-Chat eingibst. Sie beginnen mit einem Schrägstrich `/`. Mit ihnen kannst du Menüs öffnen und Serverfunktionen benutzen.
+Diese Liste erklärt die wichtigsten Befehle auf HugoSMP. Befehle werden im Minecraft-Chat eingegeben und beginnen mit `/`.
 
-Die Liste enthält Befehle aus dem offiziellen HugoSMP-Guide. Nicht jeder Befehl ist für jede Version oder jeden Spieler gleich verfügbar. Wenn etwas nicht funktioniert, schau in den Guide oder lies die Meldung im Chat.
+Nicht jeder Befehl ist auf Java und Bedrock gleich bedienbar. Manche öffnen ein Menü, andere benötigen zusätzliche Angaben. Serverfunktionen können sich ändern; aktuelle Informationen stehen mit `/guide` und im [offiziellen Guide](https://www.hugosmp.net/guide/).
 
 ## Teleport und Homes
 
 | Befehl | Erklärung |
 | --- | --- |
-| `/spawn` | Bringt dich zurück zum Spawn. |
-| `/rtp` | Öffnet ein Menü. Du kannst dich zufällig in die Overworld, den Nether oder das End teleportieren. |
-| `/sethome <Name>` | Speichert deinen aktuellen Standort, zum Beispiel mit `/sethome base`. |
-| `/home` | Zeigt deine gespeicherten Homes. |
-| `/home <Name>` | Bringt dich zu dem Home mit diesem Namen. |
-| `/tpa <Spieler>` | Fragt einen Spieler, ob du dich zu ihm teleportieren darfst. |
-| `/tpahere <Spieler>` | Fragt einen Spieler, ob er sich zu dir teleportieren darf. |
-| `/tptoggle` | Ändert, wer dir TPA-Anfragen schicken darf. |
+| `/spawn` | Teleportiert zum Spawn. |
+| `/rtp` | Öffnet die Auswahl für einen zufälligen Ort in Overworld, Nether oder End. |
+| `/sethome <Name>` | Speichert den aktuellen Standort als Home, z. B. `/sethome base`. |
+| `/home` | Öffnet die Home-Übersicht. |
+| `/home <Name>` | Teleportiert zu einem gespeicherten Home. |
+| `/homes` | Zeigt die Homes als Liste im Chat. |
+| `/renamehome <Alt> <Neu>` | Benennt ein Home um. |
+| `/delhome <Name>` | Löscht ein Home. |
+| `/tpa <Spieler>` | Fragt, ob eine Teleportation zum Spieler erlaubt ist. |
+| `/tpahere <Spieler>` | Fragt, ob der Spieler zum eigenen Standort kommen möchte. |
+| `/tptoggle` | Ändert, wer TPA-Anfragen senden darf. |
+| `/tpaccept` | Nimmt die neueste Teleport-Anfrage an. |
+| `/tpaccept <Spieler>` | Nimmt die Anfrage eines bestimmten Spielers an. |
+| `/tpdeny` | Lehnt eine Teleport-Anfrage ab. |
+| `/tpadelete` | Zieht eigene Teleport-Anfragen zurück. |
+| `/tpauto` | Premium-Funktion zum automatischen Annehmen von TPA-Anfragen. |
 
-Du hast drei Homes. Mit Premium sind es sechs. Eine TPA-Anfrage muss innerhalb von 60 Sekunden angenommen werden. Nimm Anfragen nur von Spielern an, denen du vertraust.
+Ohne Premium gibt es drei Homes, mit Premium sechs. Eine TPA-Anfrage muss innerhalb von 60 Sekunden angenommen werden. Im Kampf und während eines Duells ist Teleportieren nicht möglich.
 
-## Geld und Handel
+## Geld und Wirtschaft
 
 | Befehl | Erklärung |
 | --- | --- |
-| `/sell` | Öffnet das Menü, mit dem du Items an den Server verkaufen kannst. |
-| `/worth` | Zeigt dir, wie viel Items beim Server wert sind. |
+| `/sell` | Öffnet den Verkauf von Items an den Server. |
+| `/worth` | Zeigt den Verkaufswert von Items. |
 | `/worth <Item>` | Zeigt den Wert eines bestimmten Items. |
-| `/sellmulti` | Zeigt deinen Fortschritt beim Sellmulti und die dazugehörigen Kategorien. |
+| `/sellmulti` | Zeigt Kategorien und Fortschritt des Sellmulti. |
+| `/money` | Zeigt den Kontostand. |
+| `/money log` | Zeigt die letzten Geldbewegungen. |
+| `/pay <Spieler> <Betrag>` | Sendet einem Spieler Geld. |
+| `/baltop` | Zeigt die reichsten Spieler. |
+| `/stars` | Zeigt die Anzahl der Stars. |
+| `/keys` | Zeigt die vorhandenen Keys. |
+| `/order` | Öffnet die Orders. |
+| `/orders` | Öffnet ebenfalls die Order-Übersicht. |
 | `/ah` | Öffnet das Auktionshaus. |
-| `/ah <Suchbegriff>` | Sucht im Auktionshaus nach einem Item. |
-| `/ah sell <Preis>` | Stellt das Item in deiner Hand zum angegebenen Preis ins Auktionshaus. |
-| `/order` | Öffnet die Übersicht der Orders. |
-| `/orders` | Öffnet ebenfalls die Orders. |
-| `/shop` | Öffnet den Shop im Spiel. |
+| `/ah <Suchbegriff>` | Sucht nach einem Item im Auktionshaus. |
+| `/ah sell <Preis>` | Stellt das Item in der Hand zum angegebenen Preis ein. |
+| `/shop` | Öffnet den Ingame-Shop. |
+| `/afk` | Öffnet bzw. nutzt die AFK-Funktion zum Sammeln von Stars (Java und HugoAuth erforderlich). |
+| `/common` | Tauscht einen Key gegen ein verzaubertes Diamant-Item. |
 
-### Was ist der Unterschied?
+Beim Auktionshaus und bei Orders können Gebühren und Steuern anfallen. Die aktuellen Werte werden vor dem Bestätigen angezeigt. Die Sell-Meta wechselt ungefähr monatlich; den aktuellen Wert eines Items mit `/worth` prüfen.
 
-- **/sell:** Du verkaufst Items direkt an den Server. Der Preis wird vom Server festgelegt.
-- **/ah:** Du verkaufst Items an andere Spieler. Du legst den Preis selbst fest.
-- **/order:** Du lieferst Items, die andere Spieler suchen, und bekommst dafür Geld.
-- **/shop:** Du kaufst bestimmte Items direkt beim Server.
-
-Beim Auktionshaus und bei Orders können Gebühren und Steuern anfallen. Die aktuellen Beträge werden im jeweiligen Menü angezeigt.
-
-## Clans und Spieler
+## Clans
 
 | Befehl | Erklärung |
 | --- | --- |
 | `/clan` | Öffnet das Clan-Menü. |
 | `/clan create <Name> <Kürzel>` | Erstellt einen Clan. |
-| `/clan invite <Spieler>` | Lädt einen Spieler in deinen Clan ein. |
+| `/clan invite <Spieler>` | Lädt einen Spieler ein. |
 | `/clan join <Clan>` | Nimmt eine Clan-Einladung an. |
-| `/clan home` | Teleportiert dich zum gemeinsamen Clan-Home. |
-| `/friend` | Öffnet die Freundesfunktionen. |
+| `/clan kick <Spieler>` | Entfernt ein Mitglied (mit ausreichendem Rang). |
+| `/clan leave` | Verlässt den Clan. |
+| `/clan home` | Teleportiert zum Clan-Home. |
+| `/clan sethome` | Setzt das Clan-Home (mit ausreichendem Rang). |
+| `/clan delhome` | Löscht das Clan-Home (mit ausreichendem Rang). |
+| `/clan info` | Zeigt Informationen zum eigenen Clan. |
+| `/clan ninfo <Name>` | Zeigt Informationen zu einem anderen Clan. |
+| `/c <Nachricht>` | Schreibt in den Clan-Chat. |
 
-## Weitere Befehle
+## Freunde und private Nachrichten
 
 | Befehl | Erklärung |
 | --- | --- |
-| `/guide` | Öffnet den HugoSMP-Guide. |
-| `/wiki` | Öffnet die Informationen im Spiel. |
-| `/settings` | Öffnet deine Server-Einstellungen. |
-| `/language` | Ändert die Sprache und die Chat-Übersetzung. |
-| `/ec` | Öffnet deine Enderchest. |
-| `/vote` | Zeigt dir die Möglichkeiten zum Voten. |
-| `/2fa` | Öffnet die Einstellungen für die Zwei-Faktor-Sicherung. |
-| `/discord` | Zeigt die Schritte zum Verknüpfen deines Discord-Kontos. |
+| `/friend` | Öffnet die Freundesfunktionen. |
+| `/friend add <Spieler>` | Sendet eine Freundschaftsanfrage. |
+| `/friend accept <Spieler>` | Nimmt eine Freundschaftsanfrage an. |
+| `/friend deny <Spieler>` | Lehnt eine Freundschaftsanfrage ab. |
+| `/friend requests` | Zeigt offene Freundschaftsanfragen. |
+| `/friend list` | Zeigt die Freundesliste. |
+| `/friend remove <Spieler>` | Entfernt einen Freund. |
+| `/friend toggle` | Schaltet neue Freundschaftsanfragen ein oder aus. |
+| `/msg <Spieler> <Nachricht>` | Sendet eine private Nachricht. |
+| `/r <Nachricht>` | Antwortet auf die letzte private Nachricht. |
+| `/togglemsg` | Legt fest, wer private Nachrichten senden darf. |
+| `/ignore <Spieler>` | Ignoriert einen Spieler. |
+| `/unignore <Spieler>` | Hebt das Ignorieren auf. |
+| `/ignore list` | Zeigt die Ignorierliste. |
+| `/toggleping` | Schaltet den Ton bei Erwähnungen ein oder aus. |
 
+## PvP und Kopfgeld
 
-## Noch mehr Befehle
+| Befehl | Erklärung |
+| --- | --- |
+| `/duel` | Öffnet die Suche nach einem passenden Duellgegner. |
+| `/duel <Spieler>` | Fordert einen bestimmten Spieler heraus. |
+| `/duel accept <Spieler>` | Nimmt eine Duell-Einladung an. |
+| `/duels` | Zeigt laufende Duelle. |
+| `/spectate <Spieler>` | Schaut einem Duell zu. |
+| `/draw` | Stimmt im direkten Duell einem Unentschieden zu. |
+| `/stats` | Zeigt die Duell-Statistik. |
+| `/bounty` | Zeigt offene Kopfgelder. |
+| `/bounty <Spieler>` | Zeigt das Kopfgeld auf einen Spieler. |
+| `/bounty <Spieler> <Betrag>` | Setzt ein Kopfgeld aus. |
+| `/rtpqueue` | Sucht einen weiteren Spieler für einen Kampf in der Wildnis. |
 
-Diese Liste ist eine Auswahl und nicht vollständig. Der offizielle Guide wird vom Server-Team gepflegt und erklärt viele Funktionen genauer:
+Achtung: Bei PvP und Duellen kann das Inventar verloren gehen. Im Kampf sind Teleports und bestimmte Menüs gesperrt.
 
-[HugoSMP – offizieller Guide](https://www.hugosmp.net/guide/)
+## Spawner, Items und Shop
+
+| Befehl | Erklärung |
+| --- | --- |
+| `/spawner` | Öffnet Informationen bzw. den Kaufbereich für Spawner. |
+| `/star` | Öffnet den Kaufbereich für Star-Tools. |
+| `/toggle` | Schaltet bei bestimmten Star-Tools Behutsamkeit um. |
+| `/ec` | Öffnet die eigene Enderchest (Premium-Funktion). |
+| `/ecsee <Spieler>` | Zeigt die Enderchest eines Spielers, wenn freigegeben. |
+| `/invsee <Spieler>` | Zeigt das Inventar eines Online-Spielers, sofern freigegeben. |
+| `/trash` | Öffnet den Mülleimer (Premium-Funktion). |
+| `/store` | Öffnet den Link zum Echtgeld-Shop. |
+| `/premium` | Zeigt Informationen zum Premium-Rang. |
+| `/ruby` | Öffnet den Bereich für Ruby-Ausrüstung. |
+| `/prime` | Öffnet den Bereich für Prime-Items. |
+
+## Einstellungen, Hilfe und Sicherheit
+
+| Befehl | Erklärung |
+| --- | --- |
+| `/guide` | Öffnet den offiziellen HugoSMP-Guide. |
+| `/wiki` | Öffnet die Wiki-Informationen. |
+| `/settings` | Öffnet die Server-Einstellungen. |
+| `/language` | Ändert die Sprache und Chat-Übersetzung. |
+| `/2fa` | Öffnet die Zwei-Faktor-Sicherung. |
+| `/discord` | Zeigt die Discord-Verknüpfung. |
+| `/vote` | Zeigt den Vote-Link. |
+| `/regeln` | Öffnet das Regelwerk. |
+| `/report <Spieler>` | Meldet einen Spieler. |
+| `/chatreport <Spieler>` | Meldet Chat-Nachrichten. |
+| `/chatlog <Spieler>` | Erstellt eine Chatlog-ID. |
+| `/bug <Beschreibung>` | Meldet einen Fehler. |
+
+## Hinweise
+
+- Platzhalter wie `<Spieler>`, `<Name>` oder `<Preis>` werden durch den jeweiligen Wert ersetzt. Die spitzen Klammern werden nicht mitgeschrieben.
+- Manche Befehle benötigen Premium, einen bestimmten Clan-Rang oder eine Freigabe in den Einstellungen.
+- Auf Bedrock werden manche Menüs anders dargestellt als auf Java.
+- Wenn ein Befehl nicht funktioniert, den aktuellen Ingame-Guide oder die zugehörige Seite im [offiziellen HugoSMP-Guide](https://www.hugosmp.net/guide/) prüfen.
