@@ -20,7 +20,7 @@ Mit `/home base` kommst du später zurück. Du kannst drei Homes speichern.
 
 ## 3. Pass auf deine Base auf
 
-Auf HugoSMP gibt es keinen Grundstücksschutz. Andere Spieler können deine Base finden, Blöcke abbauen und deine Kisten plündern.
+Auf HugoSMP gibt es keinen Grundstücksschutz. Andere Spieler können deine Base finden und raiden oder griefen, also Gebäude zerstören und deine Sachen mitnehmen.
 
 - Bau deine Base möglichst versteckt.
 - Teile deine Koordinaten nur mit Leuten, denen du vertraust.
@@ -40,6 +40,8 @@ Du kannst auf verschiedene Arten Geld verdienen:
 4. Verkaufe Items im Auktionshaus mit `/ah`.
 
 Der Sellmulti kann den Verkaufspreis erhöhen. Mit `/sellmulti` siehst du, wie weit du in den einzelnen Kategorien bist. Der Bonus kann laut Guide bis zum Dreifachen reichen.
+
+Ungefähr einmal im Monat gibt es außerdem eine neue Sell-Meta. Dabei wird der `/sell`-Preis eines bestimmten Items deutlich erhöht. Wenn du herausfindest, welches Item gerade gebufft ist, kannst du gezielt danach farmen und damit gut Geld verdienen. Prüfe dafür regelmäßig `/worth` und `/changelog`.
 
 ## 5. Kauf und Verkauf im Auktionshaus
 
