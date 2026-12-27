@@ -1,68 +1,77 @@
 # Tipps für Anfänger
 
-## 1. Verschaffe dir zuerst einen Überblick
+## 1. Schau dir zuerst den Server an
 
-Wenn du neu auf HugoSMP bist, schau dir zunächst den Server und seine Funktionen an. Der Server verbindet Survival mit einer Economy. Du kannst eine Base bauen, Ressourcen sammeln und mit anderen Spielern handeln.
+Wenn du neu auf HugoSMP bist, musst du nicht sofort alles kennen. Öffne mit `/guide` den offiziellen Guide. Dort werden die wichtigsten Funktionen erklärt. Du kannst auch die [Online-Version des Guides](https://www.hugosmp.net/guide/) benutzen.
 
-Eine gute erste Anlaufstelle ist der offizielle Guide. Du erreichst ihn auf der Webseite oder im Spiel mit /guide.
+## 2. Such dir einen Platz für deine Base
 
-## 2. Finde einen Platz für deine Base
+Geh vom Spawn weg und benutze `/rtp`. Im Menü kannst du zwischen Overworld, Nether und End wählen. Für den Anfang ist die Overworld eine gute Wahl. Du landest an einem sicheren Ort. Wenn dir der Platz nicht gefällt, kannst du den Befehl erneut benutzen.
 
-Mit /rtp öffnest du ein Menü, in dem du zwischen Overworld, Nether und End wählen kannst. Für den Anfang empfiehlt die offizielle Anleitung die Overworld.
+Wenn du mit Freunden starten willst, stellt euch zusammen in die RTP-Zone am Spawn. Alle Spieler in der Zone werden gemeinsam teleportiert. Es können aber auch fremde Spieler dabei sein.
 
-Wenn du einen geeigneten Platz gefunden hast, speichere ihn mit einem Home: /sethome base. Mit /home base kannst du später zu diesem gespeicherten Ort zurückkehren. Ohne Premium stehen dir drei Homes zur Verfügung.
+Wenn du einen guten Platz gefunden hast, speichere ihn:
 
-**Wichtig:** Auf HugoSMP gibt es laut offizieller Anleitung keinen Grundstücksschutz. Andere Spieler können deine Base plündern oder Blöcke abbauen. Baue deshalb möglichst versteckt und gib deine Koordinaten nur Personen weiter, denen du vertraust. Wertvolle Items kannst du in deiner Enderchest aufbewahren.
+```
+/sethome base
+```
 
-## 3. Verdiene deine ersten Münzen
+Mit `/home base` kommst du später zurück. Du kannst drei Homes speichern.
 
-Am Anfang kannst du Items sammeln und sie verkaufen. Dafür gibt es mehrere Möglichkeiten:
+## 3. Pass auf deine Base auf
 
-- Mit /sell verkaufst du Items an den Server.
-- Mit /worth kannst du vorher den Wert eines Items prüfen.
-- Mit /order siehst du, welche Items andere Spieler suchen. Wenn du eine Bestellung belieferst, erhältst du dafür Geld.
-- Im Auktionshaus kannst du Items anderen Spielern anbieten oder Items von ihnen kaufen.
+Auf HugoSMP gibt es keinen Grundstücksschutz. Andere Spieler können deine Base finden, Blöcke abbauen und deine Kisten plündern.
 
-Vergleiche die Möglichkeiten, bevor du wertvolle Items verkaufst. Bei Orders und im Auktionshaus gelten eigene Abläufe und Gebühren, die du in den Menüs nachlesen solltest.
+- Bau deine Base möglichst versteckt.
+- Teile deine Koordinaten nur mit Leuten, denen du vertraust.
+- Lass wertvolle Items nicht einfach in normalen Kisten liegen.
+- Bewahre wichtige Sachen in deiner Enderchest auf.
+- Sei vorsichtig, wenn du andere Spieler mit `/tpahere` zu dir holst.
 
-## 4. Nutze die Commands
+Der Spawn ist geschützt, die normale Welt außerhalb des Spawns aber nicht.
 
-Einige Befehle sind besonders hilfreich, wenn du dich auf dem Server orientieren möchtest:
+## 4. Verdiene dein erstes Geld
 
-- /spawn bringt dich zum Spawn.
-- /rtp bringt dich an einen zufälligen Ort.
-- /sethome base speichert deinen Standort.
-- /home base bringt dich zurück.
-- /sell verkauft geeignete Items.
-- /order zeigt die Orders anderer Spieler.
-- /ah öffnet das Auktionshaus.
-- /guide öffnet den Server-Guide.
+Du kannst auf verschiedene Arten Geld verdienen:
 
-Weitere Befehle und Erklärungen findest du in der [Command-Übersicht](commands.md).
+1. Sammle Items und verkaufe sie mit `/sell` an den Server.
+2. Prüfe vorher mit `/worth`, wie viel ein Item wert ist.
+3. Schau mit `/order`, welche Items andere Spieler suchen. Wenn du sie lieferst, bekommst du direkt Geld.
+4. Verkaufe Items im Auktionshaus mit `/ah`.
 
-## 5. Spiele mit anderen
+Der Sellmulti kann den Verkaufspreis erhöhen. Mit `/sellmulti` siehst du, wie weit du in den einzelnen Kategorien bist. Der Bonus kann laut Guide bis zum Dreifachen reichen.
 
-HugoSMP bietet unter anderem Clans und Duelle. Wenn du mit Freunden spielen möchtest, könnt ihr gemeinsam starten. Die offizielle Anleitung beschreibt auch eine RTP-Zone am Spawn, über die Spieler zusammen an einen zufälligen Ort teleportiert werden können.
+## 5. Kauf und Verkauf im Auktionshaus
 
-Sei bei Teleport-Anfragen vorsichtig: Wenn du jemanden zu dir teleportieren lässt, kann diese Person anschließend deinen Standort und damit möglicherweise deine Base kennen.
+Mit `/ah` öffnest du das Auktionshaus. Dort kannst du Items von anderen Spielern kaufen oder deine eigenen Items anbieten.
 
-## 6. Schütze deinen Account und deine Items
+Achte auf den Preis und prüfe, ob du das Item wirklich brauchst. Beim Einstellen und Verkaufen fallen Gebühren oder Steuern an. Die genauen Beträge siehst du im Menü, bevor du bestätigst.
 
-- Teile dein Passwort oder deine Zugangsdaten mit niemandem.
-- Gib die Koordinaten deiner Base nicht leichtfertig weiter.
-- Nimm Teleport-Anfragen nur an, wenn du der Person vertraust.
-- Prüfe Links und Angebote sorgfältig.
-- Nutze für Käufe ausschließlich den offiziellen Shop unter [shop.hugosmp.net](https://shop.hugosmp.net/).
+## 6. Spiel mit Freunden
 
-Der offizielle Discord ist unter [discord.gg/hugosmp](https://discord.gg/hugosmp) erreichbar. Sei vorsichtig bei Servern oder Webseiten, die sich als HugoSMP ausgeben.
+Du kannst einen Clan gründen oder einem bestehenden Clan beitreten. Clans haben einen eigenen Chat und ein gemeinsames Home. Mit `/clan` öffnest du das Menü.
 
-## 7. Informiere dich direkt im Spiel
+Wenn du dich zu einem anderen Spieler teleportieren möchtest, kannst du `/tpa <Spieler>` verwenden. Mit `/tpahere <Spieler>` fragst du, ob jemand zu dir kommen möchte. Nimm solche Anfragen nur an, wenn du dem Spieler vertraust.
 
-Wenn du bei einem Befehl oder einer Funktion nicht weiterkommst, nutze /guide oder die offizielle Webseite. Dort werden viele Funktionen ausführlicher erklärt und Änderungen können berücksichtigt werden.
+## 7. Denk beim Kämpfen an deine Ausrüstung
 
-## Offizielle Links
+Außerhalb des geschützten Spawns können andere Spieler dich angreifen. Während eines Kampfes kannst du dich nicht teleportieren. Wenn du dich mitten im Kampf ausloggst, kann dein Inventar auf dem Boden liegen.
+
+Bei Duellen kämpfst du mit deiner eigenen Ausrüstung. Lies vorher die Regeln und setze keine Items ein, die du nicht verlieren möchtest.
+
+## 8. Weitere hilfreiche Dinge
+
+- Für jede Stunde Spielzeit bekommst du einen Key. Mit `/common` kannst du ihn gegen ein verzaubertes Diamant-Item deiner Wahl eintauschen.
+- Im Shop kannst du bestimmte Items mit deinem Geld kaufen. Öffne ihn mit `/shop`.
+- Mit `/settings` kannst du verschiedene Einstellungen ändern.
+- Mit `/ec` öffnest du deine Enderchest.
+- Mit `/vote` findest du die Möglichkeiten zum Voten.
+
+## 9. Bleib bei offiziellen Seiten
 
 - [HugoSMP-Webseite](https://www.hugosmp.net/)
-- [HugoSMP-Guide](https://www.hugosmp.net/guide/)
+- [Offizieller Guide](https://www.hugosmp.net/guide/)
 - [Offizieller Discord](https://discord.gg/hugosmp)
 - [Offizieller Shop](https://shop.hugosmp.net/)
+
+Kaufe Premium und andere Shop-Angebote nur über den offiziellen Shop. Gib niemals dein Passwort weiter.
