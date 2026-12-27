@@ -1,0 +1,5 @@
+# Spielmodi
+
+## Verfügbare Spielmodi
+
+## Besonderheiten
