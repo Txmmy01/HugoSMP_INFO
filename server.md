@@ -25,3 +25,7 @@ Die verschiedenen Möglichkeiten sorgen dafür, dass nicht jeder Spieler denselb
 Die Grundidee ist ein Community-Server mit Economy. Der Spielablauf kann für jeden anders aussehen: Manche Spieler konzentrieren sich darauf, Geld zu verdienen und reich zu werden, andere spielen lieber gemeinsam in Clans, treten in Duellen an oder nehmen an Events teil.
 
 Im Vordergrund stehen das gemeinsame Spielen und die verschiedenen Möglichkeiten, die der Server bietet.
+
+
+Servershop: https://shop.HugoSMP.net
+Webseite: https://www.HugoSMP.net
