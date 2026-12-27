@@ -22,7 +22,7 @@ Die normale Welt ist 300.000 mal 300.000 Blöcke groß. Mit `/rtp` kannst du dic
 
 Wenn du einen guten Platz gefunden hast, speichere ihn mit `/sethome base`. Mit `/home base` kommst du später zurück. Ohne Premium kannst du drei Homes speichern.
 
-**Wichtig: Es gibt keinen Grundstücksschutz.** Andere Spieler können deine Base plündern und Blöcke abbauen. Baue deshalb möglichst versteckt und teile deine Koordinaten nur mit Leuten, denen du vertraust. Wertvolle Items kannst du in deiner Enderchest aufbewahren.
+**Wichtig: Es gibt keinen Grundstücksschutz.** Andere Spieler können deine Base raiden oder griefen, also deine Gebäude zerstören und deine Sachen mitnehmen. Baue deshalb möglichst versteckt und teile deine Koordinaten nur mit Leuten, denen du vertraust. Wertvolle Items kannst du in deiner Enderchest aufbewahren.
 
 Der Spawn ist geschützt. Außerhalb des Spawns können andere Spieler dich angreifen. Während eines Kampfes kannst du dich nicht teleportieren. Wenn du dich mitten im Kampf ausloggst, kann dein Inventar auf dem Boden liegen.
 
@@ -37,6 +37,10 @@ Mit `/sell` verkaufst du Items direkt an den Server. Mit `/worth` kannst du vorh
 ### Sellmulti
 
 Der Sellmulti kann den Verkaufspreis erhöhen. Je mehr du in einer Kategorie verkaufst, desto höher wird dein Bonus. Laut Guide kann der Bonus bis zum Dreifachen reichen. Deinen Fortschritt und die Kategorien siehst du mit `/sellmulti`.
+
+### Die monatliche Sell-Meta
+
+Ungefähr einmal im Monat gibt es eine neue Meta: Bei einem bestimmten Item wird der Preis in `/sell` deutlich angehoben. Dadurch lohnt es sich, dieses Item gezielt zu farmen und zu verkaufen. Schau regelmäßig in `/worth` und `/changelog`, damit du mitbekommst, welches Item gerade besonders viel Geld bringt. Die konkreten Items können wechseln.
 
 ### Auktionshaus
 
