@@ -1,0 +1,5 @@
+# Spielprinzip
+
+## Grundidee
+
+## Spielablauf
