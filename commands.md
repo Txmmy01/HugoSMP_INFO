@@ -8,3 +8,4 @@ Commands sind eine der wichtigsten Sachen auf dem Server da das ganze Serversyst
 - /sell = Items an den Server verkaufen
 - /order = orders von items erstellen und beliefern (bringt meistens mehr geld als /sell)
 - /ah <search> = öffnet das Auktionshaus wo du Items anderer Spieler kaufen kannst.
+Es gibt noch viel mehr Befehle die wichtigsten sind bereits oben genannt.
