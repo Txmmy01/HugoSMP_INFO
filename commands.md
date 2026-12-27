@@ -69,9 +69,6 @@ Beim Auktionshaus und bei Orders können Gebühren und Steuern anfallen. Die akt
 | `/2fa` | Öffnet die Einstellungen für die Zwei-Faktor-Sicherung. |
 | `/discord` | Zeigt die Schritte zum Verknüpfen deines Discord-Kontos. |
 
-## Befehle aus deinem ursprünglichen Text
-
-Du hattest außerdem `/star`, `/ruby`, `/prime` und `/spawner` genannt. Ich lasse sie hier bewusst nicht mit einer erfundenen Erklärung stehen. Die genaue Funktion und die Voraussetzungen solltest du direkt im Spiel oder im aktuellen Guide prüfen.
 
 ## Noch mehr Befehle
 
