@@ -2,54 +2,83 @@
 
 ## Was ist HugoSMP?
 
-HugoSMP ist der Minecraft-Server von LetsHugo. SMP steht für „Survival Multiplayer“: Viele Spieler teilen sich eine gemeinsame Minecraft-Welt und können dort unabhängig voneinander oder miteinander spielen.
+HugoSMP ist der Minecraft-Server von LetsHugo. Du spielst dort Survival mit vielen anderen Spielern in einer gemeinsamen Welt. Du kannst eine eigene Base bauen, farmen, Geld verdienen, handeln oder mit anderen Spielern kämpfen.
 
-Der Schwerpunkt des Servers liegt auf Survival und einer spielergesteuerten Wirtschaft. Du kannst Ressourcen sammeln, eine eigene Base aufbauen, Items handeln und dir eigene Ziele setzen. Neben dem normalen Überleben gibt es weitere Serverfunktionen wie ein Auktionshaus, Orders und Clans.
+Der Server hat mehrere eigene Funktionen, die das normale Minecraft-Survival erweitern. Dazu gehören zum Beispiel ein Auktionshaus, Orders, Clans, Spawner und Maparts. Du kannst selbst entscheiden, worauf du dich konzentrieren möchtest.
 
-## Server beitreten
+## So kommst du auf den Server
 
 Die Serveradresse lautet **HugoSMP.net**.
 
-- **Java Edition:** Als Serveradresse HugoSMP.net eintragen.
-- **Bedrock Edition:** Ebenfalls HugoSMP.net als Adresse verwenden und zusätzlich den Port **19132** eintragen.
-- Java- und Bedrock-Spieler spielen gemeinsam in derselben Welt.
+- **Java Edition:** Gib HugoSMP.net als Serveradresse ein.
+- **Bedrock Edition:** Gib ebenfalls HugoSMP.net ein und verwende den Port **19132**.
+- Java- und Bedrock-Spieler spielen zusammen auf derselben Welt.
 
-Die offizielle Anleitung zum Beitreten und weitere Informationen findest du auf der [HugoSMP-Webseite](https://www.hugosmp.net/).
+Laut der offiziellen Webseite werden auf Java die Versionen 1.21.4 bis 26.4.1 unterstützt. Als empfohlene Version nennt die Webseite 26.4.1. Die Angaben können sich ändern. Die aktuellen Hinweise findest du unter [HugoSMP – Joinen](https://www.hugosmp.net/joinen/).
 
-## Spielprinzip
+## Die Welt und deine Base
 
-Die Grundidee ist Survival auf einer großen gemeinsamen Karte. Du suchst dir einen Ort für deine Base, sammelst Materialien und entscheidest selbst, wie du spielen möchtest.
+Die normale Welt ist 300.000 mal 300.000 Blöcke groß. Mit `/rtp` kannst du dich an einen zufälligen sicheren Ort teleportieren. Dabei kannst du zwischen Overworld, Nether und End wählen.
 
-Ein wichtiger Teil des Servers ist die Economy. Du kannst Items an den Server verkaufen oder sie anderen Spielern anbieten. Außerdem gibt es Orders: Dabei suchen Spieler bestimmte Items und bezahlen andere Spieler für die Lieferung.
+Wenn du einen guten Platz gefunden hast, speichere ihn mit `/sethome base`. Mit `/home base` kommst du später zurück. Ohne Premium kannst du drei Homes speichern.
 
-Der Spielablauf ist nicht für jeden gleich. Manche konzentrieren sich auf das Farmen und Handeln, andere bauen eine Base, spielen mit Freunden oder beschäftigen sich mit den weiteren Serverangeboten.
+**Wichtig: Es gibt keinen Grundstücksschutz.** Andere Spieler können deine Base plündern und Blöcke abbauen. Baue deshalb möglichst versteckt und teile deine Koordinaten nur mit Leuten, denen du vertraust. Wertvolle Items kannst du in deiner Enderchest aufbewahren.
 
-## Was bietet der Server?
+Der Spawn ist geschützt. Außerhalb des Spawns können andere Spieler dich angreifen. Während eines Kampfes kannst du dich nicht teleportieren. Wenn du dich mitten im Kampf ausloggst, kann dein Inventar auf dem Boden liegen.
 
-Zu den bestätigten Funktionen gehören:
+## Geld verdienen und handeln
 
-- **Economy:** Geld verdienen und Items handeln.
-- **Auktionshaus:** Items zu festgelegten Preisen kaufen und verkaufen.
-- **Orders:** Gesuchte Items für andere Spieler beschaffen und dafür bezahlt werden.
-- **Clans:** Mit anderen Spielern eine Gruppe bilden und gemeinsam spielen.
-- **Spawner:** Spawner und ihre Funktionen sind Teil des Servers.
-- **Maparts:** Eigene Motive aus Blöcken gestalten und Kopien handeln.
-- **PvP und Duelle:** Gegen andere Spieler antreten.
-- **HugoWorld und HugoPVP:** Weitere Bereiche bzw. Angebote im HugoSMP-Netzwerk.
+Geld ist ein wichtiger Teil von HugoSMP. Es gibt mehrere Wege, Items zu verkaufen oder mit anderen Spielern zu handeln.
 
-Welche Funktion du nutzt, bleibt dir überlassen. Die offizielle Übersicht mit Erklärungen findest du im [HugoSMP-Guide](https://www.hugosmp.net/guide/).
+### Items an den Server verkaufen
 
-## Wirtschaft und Handel
+Mit `/sell` verkaufst du Items direkt an den Server. Mit `/worth` kannst du vorher nachsehen, wie viel ein Item wert ist. Nicht jedes Item wird angekauft. Was der Server nicht kauft, bekommst du zurück.
 
-Es gibt mehrere Wege, mit Items Geld zu verdienen. Mit /sell verkaufst du Items an den Server. Im Auktionshaus kannst du Items anderen Spielern anbieten. Über Orders kannst du Items liefern, nach denen andere Spieler suchen.
+### Sellmulti
 
-Diese Systeme haben unterschiedliche Abläufe. Informiere dich vor einem Verkauf über den möglichen Wert deiner Items und prüfe bei Angeboten die Bedingungen im jeweiligen Menü.
+Der Sellmulti kann den Verkaufspreis erhöhen. Je mehr du in einer Kategorie verkaufst, desto höher wird dein Bonus. Laut Guide kann der Bonus bis zum Dreifachen reichen. Deinen Fortschritt und die Kategorien siehst du mit `/sellmulti`.
+
+### Auktionshaus
+
+Mit `/ah` öffnest du das Auktionshaus. Dort kannst du Items von anderen Spielern zu einem festen Preis kaufen oder deine eigenen Items anbieten. Es wird nicht geboten: Der Käufer bezahlt den angezeigten Preis.
+
+Beim Einstellen und Verkaufen fallen Gebühren oder Steuern an. Die aktuellen Beträge werden im Auktionshaus angezeigt.
+
+### Orders
+
+Mit `/order` findest du Items, die andere Spieler suchen. Du kannst eine Bestellung beliefern und bekommst das Geld direkt nach der Lieferung. Du kannst auch selbst eine Order erstellen, wenn du bestimmte Items brauchst.
+
+### Shop
+
+Mit `/shop` öffnest du den Shop im Spiel. Dort kannst du bestimmte Items direkt vom Server mit deinem Ingame-Geld kaufen. Die Auswahl und Preise siehst du im Menü.
+
+## Weitere Funktionen
+
+### Clans
+
+Du kannst einen Clan gründen oder einem Clan beitreten. Ein Clan hat ein eigenes Kürzel, einen eigenen Chat und ein gemeinsames Home. Im Clan-Menü kannst du Mitglieder einladen und die Clan-Funktionen verwalten. Clan-Duelle gehören ebenfalls zum Server.
+
+### Spawner
+
+Spawner sammeln ihre Drops in einem eigenen Lager. Laut der Server-Webseite können auf einem Spawner bis zu 640 Spawner gestapelt werden. Welche Spawner es gibt und wie sie funktionieren, wird im offiziellen Guide erklärt.
+
+### Maparts
+
+Ein Mapart ist ein Bild, das aus Blöcken gebaut und auf einer Minecraft-Karte gespeichert wird. Das Motiv ist 128 mal 128 Blöcke groß. Du kannst Kopien davon erstellen und im Auktionshaus verkaufen.
+
+### PvP und Duelle
+
+Außerhalb des geschützten Spawns können Spieler angegriffen werden. Zusätzlich gibt es Duelle. Lies vor einem Kampf die Regeln: Bei Duellen kämpfst du mit deiner eigenen Ausrüstung. Wenn du verlierst, kannst du dein Inventar verlieren.
+
+### HugoWorld und HugoPVP
+
+Neben dem SMP gibt es im HugoSMP-Netzwerk auch HugoWorld und HugoPVP. Welche Angebote dort verfügbar sind, steht auf der offiziellen Webseite.
 
 ## Wichtige Links
 
 - [Offizielle Webseite](https://www.hugosmp.net/)
-- [Offizieller Guide](https://www.hugosmp.net/guide/)
+- [Offizieller Guide mit Erklärungen](https://www.hugosmp.net/guide/)
 - [Offizieller Discord](https://discord.gg/hugosmp)
-- [Offizieller Echtgeld-Shop](https://shop.hugosmp.net/)
+- [Offizieller Shop](https://shop.hugosmp.net/)
 
-Der Echtgeld-Shop ist vom Handel mit Ingame-Geld zu unterscheiden. Kaufe nur über die offizielle Shop-Adresse.
+**Achtung:** Ingame-Geld und der Echtgeld-Shop sind zwei verschiedene Dinge. Kaufe Premium oder Gems nur über den offiziellen Shop. Laut Server-Webseite wird kein Ingame-Geld gegen echtes Geld verkauft.
