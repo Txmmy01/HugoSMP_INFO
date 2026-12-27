@@ -53,8 +53,6 @@ Beim Auktionshaus und bei Orders können Gebühren und Steuern anfallen. Die akt
 | `/clan join <Clan>` | Nimmt eine Clan-Einladung an. |
 | `/clan home` | Teleportiert dich zum gemeinsamen Clan-Home. |
 | `/friend` | Öffnet die Freundesfunktionen. |
-| `/msg <Spieler> <Nachricht>` | Schreibt einem Spieler privat. |
-| `/r <Nachricht>` | Antwortet auf eine private Nachricht. |
 
 ## Weitere Befehle
 
