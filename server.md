@@ -1,10 +1,10 @@
 # HugoSMP – Der komplette Überblick
 
-Dieser Guide fasst die wichtigsten Funktionen von HugoSMP für neue Spieler zusammen. Die Informationen orientieren sich am offiziellen HugoSMP-Guide. Serverfunktionen und Preise können sich durch Updates ändern. Die aktuellen Angaben stehen im Spiel mit `/guide` und online unter [hugosmp.net/guide](https://www.hugosmp.net/guide/).
+Willkommen auf HugoSMP! Dieser Guide erklärt die wichtigsten Funktionen des Servers und hilft beim Einstieg. Die Infos orientieren sich am offiziellen HugoSMP-Guide. Da sich Funktionen und Preise durch Updates ändern können, lohnt sich ein Blick auf `/guide` oder [hugosmp.net/guide](https://www.hugosmp.net/guide/).
 
 ## 1. Was ist HugoSMP?
 
-HugoSMP ist ein Survival-Multiplayer-Server von LetsHugo. Spieler bauen eigene Bases, sammeln Ressourcen, farmen, handeln miteinander und können PvP spielen. Zum SMP gehören unter anderem eine große Welt, ein Auktionshaus, Orders, Clans, Spawner und Maparts.
+HugoSMP ist ein Survival-Multiplayer-Server von LetsHugo. Du kannst eine eigene Base bauen, Ressourcen sammeln, farmen, mit anderen Spielern handeln und PvP spielen. Zum Server gehören unter anderem eine große Welt, ein Auktionshaus, Orders, Clans, Spawner und Maparts.
 
 Neben dem SMP gibt es im Netzwerk auch HugoPVP und HugoWorld.
 
@@ -12,21 +12,21 @@ Neben dem SMP gibt es im Netzwerk auch HugoPVP und HugoWorld.
 
 **Serveradresse:** `HugoSMP.net`
 
-- **Java Edition:** Die Adresse `HugoSMP.net` in der Serverliste eintragen.
-- **Bedrock Edition:** Ebenfalls `HugoSMP.net`, dazu den Port **19132** eintragen.
+- **Java Edition:** `HugoSMP.net` in der Serverliste eintragen.
+- **Bedrock Edition:** Ebenfalls `HugoSMP.net`, zusätzlich den Port **19132** eintragen.
 - Java und Bedrock spielen gemeinsam auf derselben Welt.
 
 Auf Java werden laut offizieller Webseite Versionen von 1.21.4 bis 26.4.1 unterstützt. Als empfohlene Version wird 26.4.1 genannt. Da sich Versionen ändern können, vor dem Beitritt die aktuelle Angabe auf der [offiziellen Webseite](https://www.hugosmp.net/) prüfen.
 
-Bei Bedrock wird das Server-Resourcepack automatisch geladen. Einige Menüs sehen anders aus als auf Java: Bedrock verwendet bei manchen Funktionen Formulare und Chat-Befehle statt anklickbarer Java-Menüs. Für Konsolen können zusätzliche Schritte nötig sein; dazu hilft der offizielle Discord.
+Bei Bedrock wird das Server-Resourcepack automatisch geladen. Einige Menüs sehen anders aus als auf Java: Bedrock verwendet bei manchen Funktionen Formulare und Chat-Befehle statt anklickbarer Java-Menüs. Für Konsolen können zusätzliche Schritte nötig sein; dabei hilft der offizielle Discord.
 
-## 3. Erste Schritte und die Welt
+## 3. Die Welt und Teleportation
 
-Die Overworld ist 300.000 × 300.000 Blöcke groß. Mit `/rtp` öffnet sich ein Menü, in dem Overworld, Nether oder End ausgewählt werden. Die Reise ist kostenlos und führt an einen sicheren zufälligen Ort.
+Die Overworld ist 300.000 × 300.000 Blöcke groß. Mit `/rtp` öffnet sich ein Menü, in dem Overworld, Nether oder End ausgewählt werden. Die Reise ist kostenlos und führt an einen zufälligen Ort.
 
 Am Spawn gibt es außerdem eine RTP-Zone. Spieler, die beim Ablauf des Countdowns darin stehen, werden gemeinsam teleportiert. Dabei können auch unbekannte Spieler mitreisen.
 
-Nach der Ankunft empfiehlt es sich, direkt ein Home zu setzen:
+Nach der Ankunft empfiehlt es sich, einen Standort für die Base zu suchen und direkt ein Home zu setzen:
 
 ```
 /sethome base
@@ -36,33 +36,27 @@ Mit `/home base` geht es später zurück. Ohne Premium gibt es drei Homes, mit P
 
 Homes lassen sich über `/home` verwalten. In bestimmten Bereichen wie Duell-Arenen, Events, HugoWorld und der AFK-Welt können keine Homes gesetzt werden.
 
-## 4. Base, Griefing und Sicherheit
+## 4. Base, Raids und Griefing
 
-Auf HugoSMP gibt es **keinen Grundstücksschutz**. Außerhalb des geschützten Spawns können andere Spieler Bases raiden oder griefen: Sie können Gebäude abbauen, Kisten öffnen und Items mitnehmen. Deshalb:
+Auf HugoSMP gibt es **keinen Grundstücksschutz**. Außerhalb des geschützten Spawns können andere Spieler Bases raiden oder griefen. Das heißt: Sie können Gebäude beschädigen, Blöcke abbauen, Kisten öffnen und Items mitnehmen.
 
-- Eine Base möglichst versteckt bauen.
-- Koordinaten nur mit vertrauten Spielern teilen.
-- Fremde nicht leichtfertig mit `/tpahere` zur Base holen.
-- Wertvolle Items in der Enderchest lagern.
-- Vor einem Kampf wertvolle Ausrüstung sicher verstauen.
+Deshalb solltest du deine Base möglichst versteckt bauen, Koordinaten nur mit vertrauten Spielern teilen und fremde Spieler nicht leichtfertig mit `/tpahere` zu dir holen. Wertvolle Items sind in der Enderchest sicherer aufgehoben.
 
-Die Enderchest ist besonders wichtig: Ihr Inhalt ist an den Spieler gebunden und bleibt auch dann sicher, wenn die Base ausgeraubt wird. Sie hat standardmäßig 27 Plätze; mit Premium sind es 54. Eine Enderchest kann normal gecraftet oder im `/shop` für 1.000 Ingame-Geld gekauft werden.
+Die Enderchest ist an den Spieler gebunden. Sie hat standardmäßig 27 Plätze; mit Premium sind es 54. Eine Enderchest kann normal gecraftet oder im `/shop` für 1.000 Ingame-Geld gekauft werden.
 
 ## 5. Geld verdienen
 
-Es gibt mehrere Wege, Geld zu verdienen:
+### Items an den Server verkaufen
 
-### Direkt an den Server verkaufen
-
-Mit `/sell` werden geeignete Items an den Server verkauft. `/worth` zeigt den Verkaufspreis. Nicht jedes Item wird angekauft.
+Mit `/sell` werden geeignete Items an den Server verkauft. Mit `/worth` lässt sich der Verkaufspreis prüfen. Nicht jedes Item wird angekauft.
 
 ### Sellmulti
 
-Der Sellmulti erhöht den Verkaufspreis in den jeweiligen Kategorien, wenn genug Items verkauft wurden. Der Bonus kann laut offiziellem Guide bis zum 3,0-fachen steigen. `/sellmulti` zeigt Kategorien und Fortschritt. Der Fortschritt wird stufenweise gesammelt; für die nächste Stufe zählt jeweils der Verkauf ohne Bonus.
+Der Sellmulti erhöht den Verkaufspreis in den jeweiligen Kategorien, wenn genug Items verkauft wurden. Der Bonus kann laut offiziellem Guide bis zum 3,0-fachen steigen. `/sellmulti` zeigt Kategorien und Fortschritt.
 
 ### Monatliche Sell-Meta
 
-Ungefähr jeden Monat gibt es eine neue Meta: Bei einem bestimmten Item wird der Preis in `/sell` deutlich angehoben. Dadurch kann es sich besonders lohnen, genau dieses Item zu farmen und zu verkaufen. Die betroffenen Items wechseln. Deshalb regelmäßig die aktuellen Server-News und den Preis mit `/worth` prüfen.
+Ungefähr jeden Monat gibt es eine neue Meta: Bei einem bestimmten Item wird der Preis in `/sell` deutlich angehoben. Dadurch kann es sich besonders lohnen, genau dieses Item zu farmen und zu verkaufen. Die betroffenen Items wechseln. Prüfe deshalb regelmäßig die aktuellen Server-News und den Preis mit `/worth`.
 
 ### Orders
 
@@ -70,13 +64,13 @@ Mit `/order` beziehungsweise `/orders` lassen sich Bestellungen anderer Spieler 
 
 ### Auktionshaus
 
-Mit `/ah` öffnet sich das Auktionshaus. Dort werden Items von Spielern zu festen Preisen angeboten. Es gibt keine Auktion mit Geboten: Der Käufer bezahlt den eingestellten Preis.
+Mit `/ah` öffnet sich das Auktionshaus. Dort werden Items von Spielern zu festen Preisen angeboten. Der Käufer bezahlt den eingestellten Preis.
 
-Zum Suchen kann `/ah <Suchbegriff>` verwendet werden. Zum Verkaufen kann ein Item über das Menü eingestellt oder mit `/ah sell <Preis>` angeboten werden. Eine Auktion läuft 24 Stunden. Beim Einstellen fällt eine Gebühr von 1 % an, die nicht erstattet wird. Beim Verkauf kommt eine zusätzliche Steuer hinzu. Die Höhe hängt vom Betrag ab und wird im Menü angezeigt.
+Zum Suchen kann `/ah <Suchbegriff>` verwendet werden. Zum Verkaufen kann ein Item über das Menü eingestellt oder mit `/ah sell <Preis>` angeboten werden. Ein Angebot läuft 24 Stunden. Beim Einstellen fällt eine Gebühr von 1 % an, die nicht erstattet wird. Beim Verkauf kommt eine zusätzliche Steuer hinzu. Die Höhe hängt vom Betrag ab und wird im Menü angezeigt.
 
 ### Weitere Einnahmen
 
-Für jede Stunde Spielzeit gibt es einen Key. Mit `/common` kann dieser gegen ein verzaubertes Diamant-Item der eigenen Wahl eingetauscht werden. Weitere Informationen zu Geld, Keys und Sellmulti stehen im [Wirtschafts-Guide](https://www.hugosmp.net/guide/wirtschaft/).
+Für jede Stunde Spielzeit gibt es einen Key. Mit `/common` kann dieser gegen ein verzaubertes Diamant-Item der eigenen Wahl eingetauscht werden. Weitere Infos zu Geld, Keys und Sellmulti stehen im [Wirtschafts-Guide](https://www.hugosmp.net/guide/wirtschaft/).
 
 ## 6. Shop, Stars, Gems und Premium
 
@@ -122,7 +116,7 @@ Das erste Bild ist das Original. Kopien können am Kartentisch mit dem Original 
 
 Ein Clan ist eine Gruppe mit eigenem Kürzel, Clan-Chat und gemeinsamem Home. Das Clan-Menü öffnet sich mit `/clan`.
 
-Ein Clan kann über das Menü oder mit `/clan create <Name> <Kürzel>` gegründet werden. Der Name hat 3 bis 16 Zeichen, das Kürzel 2 bis 5. Die Gründung ist kostenlos. Ohne Premium passen bis zu 10 Spieler in einen Clan, mit Premium bis zu 30.
+Ein Clan kann über das Menü oder mit `/clan create <Name> <Tag>` gegründet werden. Der Name hat 3 bis 16 Zeichen, das Kürzel 2 bis 5. Die Gründung ist kostenlos. Ohne Premium passen bis zu 10 Spieler in einen Clan, mit Premium bis zu 30.
 
 Mitglieder können je nach Rang unterschiedliche Rechte haben. Einladungen werden mit `/clan invite <Spieler>` verschickt. Das gemeinsame Home wird mit `/clan home` erreicht. Clan-Duelle sind ebenfalls verfügbar.
 
@@ -150,15 +144,7 @@ Mit `/bounty` können Kopfgelder angesehen und ausgesetzt werden. Wer das Ziel t
 
 Mit `/settings` wird das Einstellungsmenü geöffnet. Dort lassen sich unter anderem Privatsphäre, Chat, Teleport-Anfragen, Kontostand-Anzeige, Enderchest-Zugriff, Clan-Leuchten und Mob-Spawns einstellen.
 
-Besonders nützlich für neue Spieler:
-
-- Festlegen, wer private Nachrichten senden darf.
-- Festlegen, wer TPA-Anfragen schicken darf.
-- Entscheiden, ob andere den Kontostand sehen.
-- Prüfen, ob Monster in der Nähe spawnen dürfen.
-- Sprache und Chat-Übersetzung anpassen.
-
-## 14. Sicherheit, Regeln und Support
+## 14. Regeln, Sicherheit und Support
 
 Mit `/regeln` wird das Regelwerk geöffnet. Die Regeln gelten auch im Voice-Chat und auf dem Discord.
 
