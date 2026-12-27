@@ -1,0 +1,5 @@
+# Fazit
+
+## Zusammenfassung
+
+## Eigene Meinung
