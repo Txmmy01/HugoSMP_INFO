@@ -1,8 +1,8 @@
-# Commands – HugoSMP
+# HugoSMP – Befehlsübersicht
 
-Diese Liste erklärt die wichtigsten Befehle auf HugoSMP. Befehle werden im Minecraft-Chat eingegeben und beginnen mit `/`.
+Hier findest du die wichtigsten Befehle für HugoSMP. Gib sie einfach im Minecraft-Chat ein – jeder Befehl beginnt mit `/`.
 
-Nicht jeder Befehl ist auf Java und Bedrock gleich bedienbar. Manche öffnen ein Menü, andere benötigen zusätzliche Angaben. Serverfunktionen können sich ändern; aktuelle Informationen stehen mit `/guide` und im [offiziellen Guide](https://www.hugosmp.net/guide/).
+Einige Befehle öffnen ein Menü, andere brauchen zusätzliche Angaben. Je nach Java- oder Bedrock-Version kann die Bedienung etwas anders aussehen. Falls ein Befehl nicht funktioniert, schau in `/guide` oder im [offiziellen HugoSMP-Guide](https://www.hugosmp.net/guide/) nach.
 
 ## Teleport und Homes
 
@@ -140,9 +140,9 @@ Achtung: Bei PvP und Duellen kann das Inventar verloren gehen. Im Kampf sind Tel
 | `/chatlog <Spieler>` | Erstellt eine Chatlog-ID. |
 | `/bug <Beschreibung>` | Meldet einen Fehler. |
 
-## Hinweise
+## Kurz erklärt
 
-- Platzhalter wie `<Spieler>`, `<Name>` oder `<Preis>` werden durch den jeweiligen Wert ersetzt. Die spitzen Klammern werden nicht mitgeschrieben.
-- Manche Befehle benötigen Premium, einen bestimmten Clan-Rang oder eine Freigabe in den Einstellungen.
-- Auf Bedrock werden manche Menüs anders dargestellt als auf Java.
-- Wenn ein Befehl nicht funktioniert, den aktuellen Ingame-Guide oder die zugehörige Seite im [offiziellen HugoSMP-Guide](https://www.hugosmp.net/guide/) prüfen.
+- Platzhalter wie `<Spieler>`, `<Name>` oder `<Preis>` ersetzt du durch den passenden Namen oder Wert. Die spitzen Klammern selbst schreibst du nicht mit.
+- Einige Befehle sind nur mit Premium, einem bestimmten Clan-Rang oder einer passenden Einstellung verfügbar.
+- Auf Bedrock können Menüs anders aussehen als auf Java.
+- Server-Updates können Befehle verändern. Die aktuellsten Infos findest du in `/guide` und im [offiziellen HugoSMP-Guide](https://www.hugosmp.net/guide/).
