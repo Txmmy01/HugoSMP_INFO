@@ -2,30 +2,54 @@
 
 ## Was ist HugoSMP?
 
-HugoSMP ist ein Minecraft-Server von dem Streamer Letshugo. SMP steht für „Survival Multiplayer“. Es handelt sich um einen Community-Server, auf dem Spieler gemeinsam spielen, sich eigene Ziele setzen und miteinander interagieren können.
+HugoSMP ist der Minecraft-Server von LetsHugo. SMP steht für „Survival Multiplayer“: Viele Spieler teilen sich eine gemeinsame Minecraft-Welt und können dort unabhängig voneinander oder miteinander spielen.
 
-HugoSMP ist ein Server mit Economy-System. Im Mittelpunkt steht also unter anderem, Geld zu verdienen und sich dadurch im Spiel weiterzuentwickeln. Wie man spielt und welche Ziele man verfolgt, kann dabei für jeden Spieler unterschiedlich sein.
+Der Schwerpunkt des Servers liegt auf Survival und einer spielergesteuerten Wirtschaft. Du kannst Ressourcen sammeln, eine eigene Base aufbauen, Items handeln und dir eigene Ziele setzen. Neben dem normalen Überleben gibt es weitere Serverfunktionen wie ein Auktionshaus, Orders und Clans.
 
-## Was kann man auf dem Server machen?
+## Server beitreten
 
-Auf dem Server geht es hauptsächlich darum, Geld zu verdienen und reich zu werden. Daneben gibt es weitere Aktivitäten und Möglichkeiten, gemeinsam mit anderen Spielern Zeit zu verbringen.
+Die Serveradresse lautet **HugoSMP.net**.
 
-Dazu gehören unter anderem:
+- **Java Edition:** Als Serveradresse HugoSMP.net eintragen.
+- **Bedrock Edition:** Ebenfalls HugoSMP.net als Adresse verwenden und zusätzlich den Port **19132** eintragen.
+- Java- und Bedrock-Spieler spielen gemeinsam in derselben Welt.
 
-- Clans und das Zusammenspielen im Team
-- Duelle und Clan-Duelle
-- Regelmäßige Events
-- Custom Items
-- Handel und Aktivitäten rund um die Serverwirtschaft
+Die offizielle Anleitung zum Beitreten und weitere Informationen findest du auf der [HugoSMP-Webseite](https://www.hugosmp.net/).
 
-Die verschiedenen Möglichkeiten sorgen dafür, dass nicht jeder Spieler denselben Spielablauf haben muss. Man kann sich auf die Wirtschaft konzentrieren, mit anderen Spielern spielen oder an den weiteren Angeboten des Servers teilnehmen.
+## Spielprinzip
 
-## Spielprinzip und Community
+Die Grundidee ist Survival auf einer großen gemeinsamen Karte. Du suchst dir einen Ort für deine Base, sammelst Materialien und entscheidest selbst, wie du spielen möchtest.
 
-Die Grundidee ist ein Community-Server mit Economy. Der Spielablauf kann für jeden anders aussehen: Manche Spieler konzentrieren sich darauf, Geld zu verdienen und reich zu werden, andere spielen lieber gemeinsam in Clans, treten in Duellen an oder nehmen an Events teil.
+Ein wichtiger Teil des Servers ist die Economy. Du kannst Items an den Server verkaufen oder sie anderen Spielern anbieten. Außerdem gibt es Orders: Dabei suchen Spieler bestimmte Items und bezahlen andere Spieler für die Lieferung.
 
-Im Vordergrund stehen das gemeinsame Spielen und die verschiedenen Möglichkeiten, die der Server bietet.
+Der Spielablauf ist nicht für jeden gleich. Manche konzentrieren sich auf das Farmen und Handeln, andere bauen eine Base, spielen mit Freunden oder beschäftigen sich mit den weiteren Serverangeboten.
 
+## Was bietet der Server?
 
-Servershop: https://shop.HugoSMP.net
-Webseite: https://www.HugoSMP.net
+Zu den bestätigten Funktionen gehören:
+
+- **Economy:** Geld verdienen und Items handeln.
+- **Auktionshaus:** Items zu festgelegten Preisen kaufen und verkaufen.
+- **Orders:** Gesuchte Items für andere Spieler beschaffen und dafür bezahlt werden.
+- **Clans:** Mit anderen Spielern eine Gruppe bilden und gemeinsam spielen.
+- **Spawner:** Spawner und ihre Funktionen sind Teil des Servers.
+- **Maparts:** Eigene Motive aus Blöcken gestalten und Kopien handeln.
+- **PvP und Duelle:** Gegen andere Spieler antreten.
+- **HugoWorld und HugoPVP:** Weitere Bereiche bzw. Angebote im HugoSMP-Netzwerk.
+
+Welche Funktion du nutzt, bleibt dir überlassen. Die offizielle Übersicht mit Erklärungen findest du im [HugoSMP-Guide](https://www.hugosmp.net/guide/).
+
+## Wirtschaft und Handel
+
+Es gibt mehrere Wege, mit Items Geld zu verdienen. Mit /sell verkaufst du Items an den Server. Im Auktionshaus kannst du Items anderen Spielern anbieten. Über Orders kannst du Items liefern, nach denen andere Spieler suchen.
+
+Diese Systeme haben unterschiedliche Abläufe. Informiere dich vor einem Verkauf über den möglichen Wert deiner Items und prüfe bei Angeboten die Bedingungen im jeweiligen Menü.
+
+## Wichtige Links
+
+- [Offizielle Webseite](https://www.hugosmp.net/)
+- [Offizieller Guide](https://www.hugosmp.net/guide/)
+- [Offizieller Discord](https://discord.gg/hugosmp)
+- [Offizieller Echtgeld-Shop](https://shop.hugosmp.net/)
+
+Der Echtgeld-Shop ist vom Handel mit Ingame-Geld zu unterscheiden. Kaufe nur über die offizielle Shop-Adresse.
